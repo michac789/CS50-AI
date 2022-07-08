@@ -10,3 +10,5 @@ nim/__pycache__
 traffic/__pycache__
 parser/__pycache__
 questions/__pycache__
+config.bat
+node_modules
